@@ -1,6 +1,6 @@
 ### 丁陈辉 · dingchenhui0618-arch
 
-AI 视觉 · 品牌 GEO
+AI 视觉 · 全栈开发
 
 <table>
   <tr>
